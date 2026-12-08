@@ -21,7 +21,6 @@ export const markTeacherAttendance = async (attendanceData: {
   const { data } = await API.post("/attendance/mark", attendanceData);
   return data;
 };
-
 // 4. Fetch assignments created by teacher
 export const getTeacherAssignments = async () => {
   const { data } = await API.get("/assignments/teacher");
