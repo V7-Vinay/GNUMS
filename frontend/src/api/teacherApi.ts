@@ -26,7 +26,6 @@ export const getTeacherAssignments = async () => {
   const { data } = await API.get("/assignments/teacher");
   return data;
 };
-
 // 5. Create new assignment
 export const createTeacherAssignment = async (assignmentData: {
   title: string;
